@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me - Eileen</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="aboutme-main" style="padding: 30px 5vw;">
+        <h1 class="sub-title">More About Me ⋆౨ৎ˚⟡˖ ࣪</h1>
+        <div class="about-section hobbies-split">
+            <div class="hobbies-text">
+                <h2>My Hobbies</h2>
+                <ul>
+                    <li>Drawing</li>
+                    <li>Listening to music</li>
+                    <li>Guitar/Piano</li>
+                    <li>Badminton</li>
+                    <li>Traveling around the world</li>
+                </ul>
+            </div>
+            <div class="hobbies-image-carousel">
+                <button class="carousel-arrow left-arrow">&#8592;</button>
+                <img src="images/hobbies.jpg" alt="Hobbies" id="hobbies-carousel-img">
+                <button class="carousel-arrow right-arrow">&#8594;</button>
+            </div>
+        </div>
+        <div class="about-section">
+            <h2>My Education Journey</h2>
+            <ul class="education-list">
+                <li class="edu-bachelor">
+                    <span class="edu-label">Bachelor's Degree</span>
+                    <span class="edu-title">Nanyang Technological University (NTU)</span>
+                    <span class="edu-years">2024-2027 (Expected)</span>
+                    <a href="ntu.html" class="edu-more">See more</a>
+                </li>
+                <li class="edu-diploma">
+                    <span class="edu-label">Diploma</span>
+                    <span class="edu-title">Singapore Polytechnic (SP)</span>
+                    <span class="edu-years">2021-2024</span>
+                    <a href="sp.html" class="edu-more">See more</a>
+                </li>
+                <li class="edu-secondary">
+                    <span class="edu-label">O Levels</span>
+                    <span class="edu-title">Boon Lay Secondary School</span>
+                    <span class="edu-years">2017-2020</span>
+                    <a href="blss.html" class="edu-more">See more</a>
+                </li>
+                <li class="edu-primary">
+                    <span class="edu-label">UPSR</span>
+                    <span class="edu-title">SJK(C) Pei Hwa</span>
+                    <span class="edu-years">2010-2016</span>
+                </li>
+            </ul>
+        </div>
+        <a href="index.html" class="btn">Back to Home</a>
+    </div>
+    <script>
+        // List of your hobby images
+        const hobbyImages = [
+            'images/hobbies.jpg',
+            'images/hobbies5.jpg',
+            'images/hobbies4.jpg',
+            'images/hobbies3.jpg',
+            'images/hobbies2.jpg'
+            // Add more image paths as needed
+        ];
+        let currentImg = 0;
+
+        const imgElement = document.getElementById('hobbies-carousel-img');
+        const leftArrow = document.querySelector('.left-arrow');
+        const rightArrow = document.querySelector('.right-arrow');
+
+        function updateImage() {
+            imgElement.src = hobbyImages[currentImg];
+        }
+
+        leftArrow.addEventListener('click', () => {
+            currentImg = (currentImg - 1 + hobbyImages.length) % hobbyImages.length;
+            updateImage();
+        });
+
+        rightArrow.addEventListener('click', () => {
+            currentImg = (currentImg + 1) % hobbyImages.length;
+            updateImage();
+        });
+    </script>
+</body>
+</html> 

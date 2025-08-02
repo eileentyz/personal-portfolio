@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio Website</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/5c76f9310e.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div id="header">
+        <div class="container">
+            <nav>
+                <div class="logo-container">
+                    <img src="images/logo.png" alt="Logo" class="logo">
+                </div>
+                <div class="nav-links">
+                <ul id="sidemenu">
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Interest</a></li>
+                    <li><a href="#portfolio">Project</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <i class="fa-solid fa-xmark" onclick="closemenu()"></i>
+                </ul>
+                <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+                </div>
+            </nav>
+            <div class="header-text">
+                <h1>⋆. 𐙚 ˚<br>Hi, I'm <span>Eileen</span></h1>
+                <p>Penultimate-year EEE Undergraduate</p>
+                <p>@ NTU Singapore</p>
+                
+            </div>
+        </div>
+    </div>
+    <!-- about -->
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="images/user.png" alt="User">
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-title">About Me</h1>
+                    <p> 
+                        I am passionate about both hardware and software engineering, and I am driven by a desire to use technology to solve real-world problems. With a curious mind and a constant drive to learn, I thrive on building innovative solutions that make a meaningful impact. I am always eager to grow, take on new challenges, and apply my skills in ways that truly matter! ₊˚⊹ 
+                    </p>
+                    
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                        <p class="tab-links" onclick="opentab('experience')">Work Experience</p>
+                        <p class="tab-links" onclick="opentab('education')">Education</p>
+                        <p class="tab-links" onclick="opentab('achievements')">Achievements</p>
+                    </div>
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li><span>Programming</span><br>C, C++, C#, MATLAB, Verilog</li>
+                            <li><span>AI/ML</span><br>Python, TensorFlow, PyTorch, Scikit-learn</li>
+                            <li><span>Web Development</span><br>HTML, CSS, JavaScript, React, Node.js</li>
+                            <li><span>Embedded Systems</span><br>Arduino, Raspberry Pi, ESP32, ESP8266</li>
+                            <li><span>Hardware</span><br>FPGA, PCB Design, Circuit Design, PCB Layout, PCB Prototyping</li>
+                            <li><span>Tools</span><br>GitHub, VS Code, Visual Studio, Unity, PyCharm, Figma, Adobe Photoshop, Adobe Illustrator, Microsoft Office, Canva, PowerPoint, Excel</li>
+                            <li><span>Languages</span><br>English, Mandarin, Malay</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="experience">
+                        <ul>
+                            <li><span>Jun 2025 - Present | Coding Instructor </span><br>Lyza Education</li>
+                            <li><span>Apr 2024 - Jul 2024 | Research Assistant </span><br>Singapore Polytechnic</li>
+                            <li><span>Sep 2023 - Feb 2024 | VR Game Developer x Clinical Research Assistant Intern </span><br>Singapore Polytechnic</li>
+                            <li><span>Nov 2020 - Nov 2022 | Barista </span><br>LiHo Tea</li>
+                            <li><span>Nov 2021 - Mar 2022 | Brand Ambassador </span><br>Atome</li>
+
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="education">
+                        <ul>
+                            <li><span>Aug 2024 - Jun 2027 (Expected) | Bachelor of Engineering in Electrical and Electronic Engineering</span><br>Nanyang Technological University (NTU) <span style="color: gray;">| ASEAN Undergraduate Scholarship</span></li>
+                            <li><span>Mar 2023 - Sep2023 | STEM First FinTech Programme</span><br>United Woman Singapore</li>
+                            <li><span>Apr 2021 - Apr 2024 | Diploma (with Merit) in Electrical and Electronic Engineering</span><br>Singapore Polytechnic (CGPA: 3.96/4.00) <span style="color: gray;">| Ngee Ann Kongsi Scholarship</span></li>
+                            <li><span>Jan 2017 - Jan 2020 | O Levels</span><br>Boon Lay Secondary School (L1R4:10)</li>
+                            <li><span>Jan 2010 - Jan 2016 | UPSR</span><br>SJK(C) Pei Hwa (6A1B)</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="achievements">
+                        <ul>
+                            <li><span>StarWell: The Student Wellness Hackathon (2025)</span><br>Winner (Top 8 Finalists)</li>
+                            <li><span>Manus x OOJU XR Hackathon (2025)</span><br>Explorer Award</li>
+                            <li><span>Engineering Innovation Challenge (2024)</span><br>Merit Winner</li>
+                            <li><span>Lee Hsien Loong Interactive Digital Media Smart Nation Award (2024)</span><br>Top 10 Finalists</li>
+                            <li><span>National IoT Competition (2024)</span><br>1st Runner-Up</li>
+                            <li><span>Singapore Youth Festival (SYF) Central Judging of Chinese Orchestra (2019)</span><br>Distinction</li>
+                            <li><span>National Youth Achievement Award (NYAA) (2019)</span><br>Bronze Level</li>
+                            <li><span>Chinese Language Quiz (Group) (2019)</span><br>First Prize</li>
+                            <li><span>Additional Mathematics & Combined Humanities (2019)</span><br>Top Student</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <a href="aboutme.html" class="btn">. ݁₊ ⊹ . ݁ ⟡ View more about me  ݁ . ⊹ ₊ ݁.</a>
+    </div>
+    <!-- services -->
+    <div id="services">
+        <div class="container">
+            <h1 class="sub-title">My Interests</h1>
+            <div class="services-list">
+                <div>
+                    <i class="fa-solid fa-microchip"></i>
+                    <h2>Embedded Systems</h2>
+                    <p>I design and build microcontroller-based systems using platforms like STM32 and Arduino, integrating sensors, communication protocols, and real-world applications.</p>
+                    <!-- <a href="#">Learn more</a>  -->
+                </div>
+                <div>
+                    <i class="fa-solid fa-brain"></i>
+                    <h2>AI/ML</h2>
+                    <p>I have worked on using data to solve real-life problems with tools like scikit-learn and pandas. I am also exploring LLMs, RAG, and APIs to better understand how AI can be applied in practice.</p>
+                    <!-- <a href="#">Learn more</a>  -->
+                </div>
+                <div>
+                    <i class="fa-solid fa-gamepad"></i>
+                    <h2>Game & Software Dev</h2>
+                    <p>From Unity 2D games to Python tools, I enjoy bringing creative ideas to life with interactive interfaces and efficient backend systems.</p>
+                    <!-- <a href="#">Learn more</a>  -->
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- portfolio -->
+    <div id="portfolio">
+        <div class="container">
+            <h1 class="sub-title">My Projects</h1>
+            <div class="work-list">
+                <div class="work">
+                    <img src="images/work-1.png" alt="work">
+                    <div class="layer">
+                        <h3>CapyCare •⩊•</h3>
+                        <p>A friendly AI-powered mood tracking and mental health companion app featuring Capy, an empathetic capybara chatbot that helps you feel better through conversation, music therapy, emotional support, and crisis intervention.</p>
+                        <a href="https://github.com/eileentyz/CapyCare-mood-tracker"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="images/work-2.png" alt="work">
+                    <div class="layer">
+                        <h3>Code Valley ᯓ★</h3>
+                        <p>A cozy 2D Unity game where you learn Python programming through gameplay!</p>
+                        <a href="https://github.com/eileentyz/code-valley-python-game"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="images/work-3.png" alt="work">
+                    <div class="layer">
+                        <h3>Carnival Reverie – A Sentimental Adventure</h3>
+                        <p>A Virtual Reality (VR) game that provides an immersive, therapeutic, and engaging rehabilitation experience for the elderly.</p>
+                        <a href="https://youtu.be/E6LyI3gJ27I"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+            </div>
+            <a href="projects.html" class="btn">See more</a>
+        </div>
+    </div>
+    <!-- contact -->
+    <div id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="contact-left">
+                    <h1 class="sub-title">Contact Me</h1>
+                    <p><i class="fa-solid fa-envelope"></i>eteoh001@e.ntu.edu.sg</p>
+                    <p><i class="fa-solid fa-phone"></i>+65 9272 1225</p>
+                    <p><i class="fa-solid fa-location-dot"></i>Singapore</p>
+                    <div class="social-icons">
+                        <a href="https://www.linkedin.com/in/eileen-teoh-890915211"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="https://github.com/eileentyz"><i class="fa-brands fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="contact-right">
+                    <form name="submit-to-google-sheet">
+                        <input type="text" name="Name" placeholder="Your Name" required>
+                        <input type="email" name="Email" placeholder="Your Email" required>
+                        <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                        <button type="submit" class="btn btn2">Submit</button>
+                    </form>
+                    <span id="msg">
+                        Your message has been sent successfully!
+                    </span>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>Copyright © Eileen. Made with <i class="fa-solid fa-heart"></i> by Eileen</p>
+        </div>
+    </div>
+    <script>
+        var tablinks = document.getElementsByClassName("tab-links");
+        var tabcontents = document.getElementsByClassName("tab-contents");
+
+        function opentab(tabname){
+            for(tablink of tablinks){
+                tablink.classList.remove("active-link");
+            }
+            for(tabcontent of tabcontents){
+                tabcontent.classList.remove("active-tab");
+            }
+            event.currentTarget.classList.add("active-link");
+            document.getElementById(tabname).classList.add("active-tab");
+        }
+    </script>
+    <script>
+        var sidemenu = document.getElementById("sidemenu");
+
+        function openmenu(){
+            sidemenu.style.right = "0";
+        }
+
+        function closemenu(){
+            sidemenu.style.right = "-200px";
+        }
+    </script>
+    <script>
+        const scriptURL = 'https://script.google.com/macros/s/AKfycbyf41WCaoIjTppT4Avr2TqaRF5lD7d6YQsgo6bebUgY7c7a0nBcQXaxreTwYqd6jHNHsA/exec'
+        const form = document.forms['submit-to-google-sheet']
+        const msg = document.getElementById("msg");
+
+        form.addEventListener('submit', e => {
+          e.preventDefault()
+          fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+            .then(response => {
+                msg.innerHTML = "Message sent successfully!";
+                msg.classList.add("show");
+                setTimeout(function(){
+                    msg.innerHTML = "";
+                    msg.classList.remove("show");
+                }, 5000)
+                form.reset();
+            })
+            .catch(error => console.error('Error!', error.message))
+        })
+      </script>
+</body>
+</html>

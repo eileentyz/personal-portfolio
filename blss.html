@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NTU Experience - Eileen</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="aboutme-main" style="padding: 30px 5vw;">
+        <h1 class="sub-title">BLSS Experience ⭑.ᐟ</h1>
+        <div class="tab-bar">
+            <button class="tab-link active" onclick="openTab('leadership')">Leadership</button>
+            <button class="tab-link" onclick="openTab('achievements')">Achievements & Competitions</button>
+            <button class="tab-link" onclick="openTab('volunteer')">Volunteer Experience</button>
+        </div>
+        <div id="leadership" class="tab-section active-tab">
+            <div class="about-section">
+                <div class="edu-showcase-row">
+                    <div class="edu-image-carousel">
+                        <button class="carousel-arrow left-arrow">&#8592;</button>
+                        <img src="images/co1.jpg" alt="NTU Leadership" id="leadership-carousel-img" class="edu-showcase-img">
+                        <button class="carousel-arrow right-arrow">&#8594;</button>
+                    </div>
+                        <div class="edu-showcase-desc">
+                        <h3>Vice Chairperson | Chinese Orchestra</h3>
+                        <p>Oversaw orchestra operations, coordinated events and rehearsals, and supported member engagement to ensure smooth performances.</p>
+                    </div>
+                </div>
+                <div class="edu-showcase-row">
+                    <img src="images/studentcouncil.jpeg" alt="NTU Leadership" id="leadership2-carousel-img" class="edu-showcase-img">
+                    <div class="edu-showcase-desc">
+                        <h3>Student Leader & Student Outreach Ambassador | Student Council</h3>
+                        <p>Led and supported student initiatives, represented the student body in outreach activities, and promoted events to foster school spirit and community involvement.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="achievements" class="tab-section">
+            <div class="about-section">
+                <div class="edu-showcase-row">
+                    <img src="images/syf1.jpeg" alt="NTU Competition" id="competition1-carousel-img" class="edu-showcase-img">
+                    <div class="edu-showcase-desc">
+                        <h3>Singapore Youth Festival (SYF) Central Judging of Chinese Orchestra 2019 | Distinction</h3>
+                        <p>Performed as part of the school’s Chinese Orchestra, contributing to a Distinction award at the SYF Central Judging.</p>
+                    </div>
+                </div>
+                <div class="edu-showcase-row">
+                    <div class="edu-image-carousel">
+                        <button class="carousel-arrow left-arrow">&#8592;</button>
+                        <img src="images/nyaa.png" alt="NTU Competition" id="competition2-carousel-img" class="edu-showcase-img">
+                        <button class="carousel-arrow right-arrow">&#8594;</button>
+                </div>
+                    <div class="edu-showcase-desc">
+                        <h3>National Youth Achievement Award (NYAA)  | Bronze Level</h3>
+                        <p>Completed the Bronze Level NYAA through community service, skill development, physical recreation, and an adventurous journey.</p>
+                    </div>
+                </div>
+                <div class="edu-showcase-row">
+                    <img src="images/xxx.jpg" alt="Competition" id="competition3-carousel-img" class="edu-showcase-img">
+                    <div class="edu-showcase-desc">
+                        <h3>Chinese Language Quiz (Group) | First Prize</h3>
+                        <p>Secured first prize in a team-based Chinese language quiz competition, demonstrating strong teamwork and language proficiency.</p>
+                    </div>
+                </div>
+                <div class="edu-showcase-row">
+                        <img src="images/xxx.jpeg" alt="Competition" id="competition4-carousel-img" class="edu-showcase-img">
+                    <div class="edu-showcase-desc">
+                        <h3>Additional Mathematics & Combined Humanities | Top Student</h3>
+                        <p>Recognized as the top-performing student in Additional Mathematics and Combined Humanities for outstanding academic achievement.</p>
+                    </div>
+                </div>
+                <div class="edu-showcase-row">
+                    <img src="images/xxx.jpeg" alt="Competition" id="competition4-carousel-img" class="edu-showcase-img">
+                <div class="edu-showcase-desc">
+                    <h3>National Chinese Challenge 2018 & 2019</h3>
+                    <p>Represented the school in the National Chinese Essay Challenge for two consecutive years.</p>
+                </div>
+            </div>
+            </div>
+        </div>
+        <div id="volunteer" class="tab-section">
+            <div class="about-section">
+                <div class="edu-showcase-row">
+                        <img src="images/feiyue.jpg" alt="NTU Volunteer" id="volunteer1-carousel-img" class="edu-showcase-img">
+                    <div class="edu-showcase-desc">
+                        <h3>Student Volunteer | Fei Yue</h3>
+                        <p>Coordinated workshops aimed at teaching the elderly how to play traditional Chinese musical instruments such as the Dizi (Chinese flute)</p>
+                    </div>
+                </div>
+                <div class="edu-showcase-row">
+                        <img src="images/blcc.png" alt="NTU Volunteer" id="volunteer2-carousel-img" class="edu-showcase-img">
+                    <div class="edu-showcase-desc">
+                        <h3>Student Volunteer | Boon Lay Community Club</h3>
+                        <p>Distributed these hampers to elderly residents residing in the nearby HDB neighborhood.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <a href="aboutme.html" class="btn">Back to About Me</a>
+    </div>
+    <script>
+function openTab(tabName) {
+    // Hide all tab sections
+    document.querySelectorAll('.tab-section').forEach(section => {
+        section.classList.remove('active-tab');
+    });
+    // Remove active from all tab links
+    document.querySelectorAll('.tab-link').forEach(btn => {
+        btn.classList.remove('active');
+    });
+    // Show the selected tab
+    document.getElementById(tabName).classList.add('active-tab');
+    // Set the button as active
+    event.currentTarget.classList.add('active');
+}
+
+// Define image arrays for each carousel
+const leadershipImages = [
+    'images/co1.jpg',
+    'images/co2.jpg',
+    'images/co3.jpg'
+];
+
+const leadership2Images = [
+    'images/xxx.png'
+];
+
+const leadership3Images = [
+    'images/ntu-leadership2.jpg',
+    'images/ntu-leadership3.jpg',
+    'images/ntu-leadership4.jpg',
+    'images/ntu-leadership5.jpg'
+];
+
+const leadership4Images = [
+    'images/marvel.jpeg'
+];
+
+const leadership5Images = [
+    'images/linux1.jpg',
+    'images/linux2.jpg',
+    'images/linux3.jpg'
+];
+
+// Competition section carousels
+const competition1Images = [
+    'images/starwell.jpg'
+];
+
+const competition2Images = [
+    'images/manus1.jpeg',
+    'images/manus2.jpeg',
+    'images/manus3.png'
+];
+
+const competition3Images = [
+    'images/escendo1.jpg',
+    'images/escendo2.jpg'
+];
+
+const competition4Images = [
+    'images/datathon.jpeg'
+];
+
+// Volunteer section carousels
+const volunteer1Images = [
+    'images/eveny1.jpeg',
+    'images/event2.jpeg'
+];
+
+const volunteer2Images = [
+    'images/foodnote1.jpeg',
+    'images/foodnote2.jpeg'
+];
+
+const volunteer3Images = [
+    'images/purpleparade1.jpeg',
+    'images/purpleparade2.jpeg'
+];
+
+const volunteer4Images = [
+    'images/ntu-volunteer.jpg',
+    'images/toy1.jpg',
+    'images/toy2.jpg'
+];
+
+// Add more arrays for other carousels as needed
+
+let currentImgIndex = {
+    'leadership-carousel-img': 0,
+    'leadership2-carousel-img': 0,
+    'leadership3-carousel-img': 0,
+    'leadership4-carousel-img': 0,
+    'leadership5-carousel-img': 0,
+    'competition1-carousel-img': 0,
+    'competition2-carousel-img': 0,
+    'competition3-carousel-img': 0,
+    'competition4-carousel-img': 0,
+    'volunteer1-carousel-img': 0,
+    'volunteer2-carousel-img': 0,
+    'volunteer3-carousel-img': 0,
+    'volunteer4-carousel-img': 0
+    // Add more carousels as needed
+};
+
+function updateCarouselImage(carouselId, imageArray) {
+    const imgElement = document.getElementById(carouselId);
+    if (imgElement && imageArray.length > 0) {
+        imgElement.src = imageArray[currentImgIndex[carouselId]];
+    }
+}
+
+function nextImage(carouselId, imageArray) {
+    if (imageArray.length > 0) {
+        currentImgIndex[carouselId] = (currentImgIndex[carouselId] + 1) % imageArray.length;
+        updateCarouselImage(carouselId, imageArray);
+    }
+}
+
+function prevImage(carouselId, imageArray) {
+    if (imageArray.length > 0) {
+        currentImgIndex[carouselId] = (currentImgIndex[carouselId] - 1 + imageArray.length) % imageArray.length;
+        updateCarouselImage(carouselId, imageArray);
+    }
+}
+
+// Add event listeners to all carousel arrows
+document.addEventListener('DOMContentLoaded', function() {
+    // Leadership carousel (first one)
+    const leadershipLeft = document.querySelector('#leadership .edu-showcase-row:nth-child(1) .left-arrow');
+    const leadershipRight = document.querySelector('#leadership .edu-showcase-row:nth-child(1) .right-arrow');
+    
+    if (leadershipLeft) {
+        leadershipLeft.addEventListener('click', () => prevImage('leadership-carousel-img', leadershipImages));
+    }
+    if (leadershipRight) {
+        leadershipRight.addEventListener('click', () => nextImage('leadership-carousel-img', leadershipImages));
+    }
+    
+    // Leadership2 carousel (second one)
+    const leadership2Left = document.querySelector('#leadership .edu-showcase-row:nth-child(2) .left-arrow');
+    const leadership2Right = document.querySelector('#leadership .edu-showcase-row:nth-child(2) .right-arrow');
+    
+    if (leadership2Left) {
+        leadership2Left.addEventListener('click', () => prevImage('leadership2-carousel-img', leadership2Images));
+    }
+    if (leadership2Right) {
+        leadership2Right.addEventListener('click', () => nextImage('leadership2-carousel-img', leadership2Images));
+    }
+    
+    // Leadership3 carousel (third one)
+    const leadership3Left = document.querySelector('#leadership .edu-showcase-row:nth-child(3) .left-arrow');
+    const leadership3Right = document.querySelector('#leadership .edu-showcase-row:nth-child(3) .right-arrow');
+    
+    if (leadership3Left) {
+        leadership3Left.addEventListener('click', () => prevImage('leadership3-carousel-img', leadership3Images));
+    }
+    if (leadership3Right) {
+        leadership3Right.addEventListener('click', () => nextImage('leadership3-carousel-img', leadership3Images));
+    }
+    
+    // Leadership4 carousel (fourth one)
+    const leadership4Left = document.querySelector('#leadership .edu-showcase-row:nth-child(4) .left-arrow');
+    const leadership4Right = document.querySelector('#leadership .edu-showcase-row:nth-child(4) .right-arrow');
+    
+    if (leadership4Left) {
+        leadership4Left.addEventListener('click', () => prevImage('leadership4-carousel-img', leadership4Images));
+    }
+    if (leadership4Right) {
+        leadership4Right.addEventListener('click', () => nextImage('leadership4-carousel-img', leadership4Images));
+    }
+    
+    // Leadership5 carousel (fifth one)
+    const leadership5Left = document.querySelector('#leadership .edu-showcase-row:nth-child(5) .left-arrow');
+    const leadership5Right = document.querySelector('#leadership .edu-showcase-row:nth-child(5) .right-arrow');
+    
+    if (leadership5Left) {
+        leadership5Left.addEventListener('click', () => prevImage('leadership5-carousel-img', leadership5Images));
+    }
+    if (leadership5Right) {
+        leadership5Right.addEventListener('click', () => nextImage('leadership5-carousel-img', leadership5Images));
+    }
+
+    // Competition1 carousel (first one)
+    const competition1Left = document.querySelector('#achievements .edu-showcase-row:nth-child(1) .left-arrow');
+    const competition1Right = document.querySelector('#achievements .edu-showcase-row:nth-child(1) .right-arrow');
+
+    if (competition1Left) {
+        competition1Left.addEventListener('click', () => prevImage('competition1-carousel-img', competition1Images));
+    }
+    if (competition1Right) {
+        competition1Right.addEventListener('click', () => nextImage('competition1-carousel-img', competition1Images));
+    }
+
+    // Competition2 carousel (second one)
+    const competition2Left = document.querySelector('#achievements .edu-showcase-row:nth-child(2) .left-arrow');
+    const competition2Right = document.querySelector('#achievements .edu-showcase-row:nth-child(2) .right-arrow');
+
+    if (competition2Left) {
+        competition2Left.addEventListener('click', () => prevImage('competition2-carousel-img', competition2Images));
+    }
+    if (competition2Right) {
+        competition2Right.addEventListener('click', () => nextImage('competition2-carousel-img', competition2Images));
+    }
+
+    // Competition3 carousel (third one)
+    const competition3Left = document.querySelector('#achievements .edu-showcase-row:nth-child(3) .left-arrow');
+    const competition3Right = document.querySelector('#achievements .edu-showcase-row:nth-child(3) .right-arrow');
+
+    if (competition3Left) {
+        competition3Left.addEventListener('click', () => prevImage('competition3-carousel-img', competition3Images));
+    }
+    if (competition3Right) {
+        competition3Right.addEventListener('click', () => nextImage('competition3-carousel-img', competition3Images));
+    }
+
+    // Competition4 carousel (fourth one)
+    const competition4Left = document.querySelector('#achievements .edu-showcase-row:nth-child(4) .left-arrow');
+    const competition4Right = document.querySelector('#achievements .edu-showcase-row:nth-child(4) .right-arrow');
+
+    if (competition4Left) {
+        competition4Left.addEventListener('click', () => prevImage('competition4-carousel-img', competition4Images));
+    }
+    if (competition4Right) {
+        competition4Right.addEventListener('click', () => nextImage('competition4-carousel-img', competition4Images));
+    }
+
+    // Volunteer1 carousel (first one)
+    const volunteer1Left = document.querySelector('#volunteer .edu-showcase-row:nth-child(1) .left-arrow');
+    const volunteer1Right = document.querySelector('#volunteer .edu-showcase-row:nth-child(1) .right-arrow');
+
+    if (volunteer1Left) {
+        volunteer1Left.addEventListener('click', () => prevImage('volunteer1-carousel-img', volunteer1Images));
+    }
+    if (volunteer1Right) {
+        volunteer1Right.addEventListener('click', () => nextImage('volunteer1-carousel-img', volunteer1Images));
+    }
+
+    // Volunteer2 carousel (second one)
+    const volunteer2Left = document.querySelector('#volunteer .edu-showcase-row:nth-child(2) .left-arrow');
+    const volunteer2Right = document.querySelector('#volunteer .edu-showcase-row:nth-child(2) .right-arrow');
+
+    if (volunteer2Left) {
+        volunteer2Left.addEventListener('click', () => prevImage('volunteer2-carousel-img', volunteer2Images));
+    }
+    if (volunteer2Right) {
+        volunteer2Right.addEventListener('click', () => nextImage('volunteer2-carousel-img', volunteer2Images));
+    }
+
+    // Volunteer3 carousel (third one)
+    const volunteer3Left = document.querySelector('#volunteer .edu-showcase-row:nth-child(3) .left-arrow');
+    const volunteer3Right = document.querySelector('#volunteer .edu-showcase-row:nth-child(3) .right-arrow');
+
+    if (volunteer3Left) {
+        volunteer3Left.addEventListener('click', () => prevImage('volunteer3-carousel-img', volunteer3Images));
+    }
+    if (volunteer3Right) {
+        volunteer3Right.addEventListener('click', () => nextImage('volunteer3-carousel-img', volunteer3Images));
+    }
+
+    // Volunteer4 carousel (fourth one)
+    const volunteer4Left = document.querySelector('#volunteer .edu-showcase-row:nth-child(4) .left-arrow');
+    const volunteer4Right = document.querySelector('#volunteer .edu-showcase-row:nth-child(4) .right-arrow');
+
+    if (volunteer4Left) {
+        volunteer4Left.addEventListener('click', () => prevImage('volunteer4-carousel-img', volunteer4Images));
+    }
+    if (volunteer4Right) {
+        volunteer4Right.addEventListener('click', () => nextImage('volunteer4-carousel-img', volunteer4Images));
+    }
+});
+</script>
+</body>
+</html> 
